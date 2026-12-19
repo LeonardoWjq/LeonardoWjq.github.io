@@ -1,0 +1,142 @@
+{
+  "name": "Jiuqi Wang",
+  "title": "Jiuqi Wang — Reinforcement Learning & Agentic Systems",
+  "description": "Ph.D. student in Computer Science at the University of Virginia and former Student Researcher at Google DeepMind, working on reinforcement learning theory, in-context learning, continual learning, and agentic systems.",
+  "url": "https://leonardowjq.github.io",
+  "avatar": "/images/profile2.png",
+  "avatar_alt": "Portrait of Jiuqi Wang",
+  "email": "jiuqi@email.virginia.edu",
+  "location": "Charlottesville, VA",
+  "cv_url": "/files/CV.pdf",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=C1H3CiQAAAAJ&hl=en",
+      "external": true
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/LeonardoWjq",
+      "external": true
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jiuqi-wang-671111196/",
+      "external": true
+    }
+  ],
+  "research_interests": [
+    "Reinforcement Learning",
+    "LLM Agents",
+    "In-Context Learning",
+    "Continual Learning"
+  ],
+  "experience": [
+    {
+      "period": "May 2026 – Nov 2026",
+      "role": "Student Researcher",
+      "org": "Google DeepMind",
+      "org_url": "https://deepmind.google/",
+      "location": "London, UK",
+      "summary": "Autonomous Agents (A²) team, hosted by Dr. Martin Klissarov and Hao Sun. Investigated continual in-context learning in LLM agents, a novel mechanism for context rot in long-horizon tasks, and a benchmark for continual decision-making under non-stationarity (work under internal review before public release)."
+    },
+    {
+      "period": "Jun 2025 – Dec 2025",
+      "role": "Research Scientist Intern",
+      "org": "Pokee AI",
+      "org_url": "https://pokee.ai/",
+      "location": "Remote, USA",
+      "summary": "Co-led PokeeResearch-7B (1.1k+ GitHub stars, 400+ forks), an open-source deep research agent trained via RLAIF with verl, alongside web search tool-call infrastructure and evaluation pipelines."
+    }
+  ],
+  "education": [
+    {
+      "period": "2023 - 2027 (expected)",
+      "degree": "Ph.D. in Computer Science",
+      "institution": "University of Virginia",
+      "institution_url": "https://engineering.virginia.edu/departments/computer-science",
+      "location": "Charlottesville, VA",
+      "details": "Advised by Dr. Shangtong Zhang · Sequential Intelligence Lab"
+    },
+    {
+      "period": "2021 - 2023",
+      "degree": "M.Sc. in Computing Science (Thesis)",
+      "institution": "University of Alberta",
+      "institution_url": "https://www.ualberta.ca/",
+      "location": "Edmonton, AB",
+      "details": "Co-supervised by Dr. Martin Müller and Dr. Jonathan Schaeffer"
+    },
+    {
+      "period": "2017 - 2021",
+      "degree": "B.Sc. in Honours Computer Science",
+      "institution": "McGill University",
+      "institution_url": "https://www.mcgill.ca/",
+      "location": "Montréal, QC",
+      "details": "SURA undergraduate research supervised by Dr. Hsiu-chin Lin"
+    }
+  ],
+  "teaching": [
+    {
+      "period": "Spring 2026, Fall 2024",
+      "course": "Reinforcement Learning",
+      "institution": "University of Virginia"
+    },
+    {
+      "period": "Spring 2022",
+      "course": "Search, Knowledge and Simulations",
+      "institution": "University of Alberta"
+    }
+  ],
+  "honors": [
+    {
+      "period": "Apr 2025",
+      "title": "AISTATS Best Reviewer Award"
+    },
+    {
+      "period": "May 2024",
+      "title": "AI-SCORE Summer School Fellow"
+    },
+    {
+      "period": "Jul 2023",
+      "title": "IEEE CIS Travel Grant"
+    }
+  ],
+  "reviewing": [
+    {
+      "venue": "NeurIPS",
+      "years": "2025 – 2026"
+    },
+    {
+      "venue": "ICML",
+      "years": "2024 – 2026"
+    },
+    {
+      "venue": "ICLR",
+      "years": "2024 – 2026"
+    },
+    {
+      "venue": "AISTATS",
+      "years": "2024 – 2026"
+    },
+    {
+      "venue": "RLC",
+      "years": "2024 – 2026"
+    },
+    {
+      "venue": "EWRL",
+      "years": "2026"
+    },
+    {
+      "venue": "IJCAI",
+      "years": "2025 – 2026"
+    },
+    {
+      "venue": "AAMAS",
+      "years": "2025 – 2026"
+    },
+    {
+      "venue": "ACML",
+      "years": "2024"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-_site/
-Gemfile.lock
-venv
+venv/
+__pycache__/
+*.pyc
 .DS_Store

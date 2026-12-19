@@ -1,0 +1,15 @@
+- **Sep 2026** Our [paper](https://arxiv.org/abs/2605.09044) on predicting plasticity in deep continual learning was accepted at **NeurIPS 2026**! I will also be presenting our [JMLR paper](https://www.jmlr.org/papers/v27/24-1538.html) at the conference. Feel free to reach out if you are going to Atlanta.
+- **May 2026** Joined [Google DeepMind](https://deepmind.google/) London as a student researcher in the Autonomous Agents $\left(A^2\right)$ team, hosted by [Martin Klissarov](https://mklissa.github.io/) and [Hao Sun](https://holarissun.github.io/).
+- **May 2026** Our [paper](https://dl.acm.org/doi/abs/10.1145/3770855.3819029) on inference-time RL for research ideation was accepted at **KDD 2026 AI for Sciences Track**.
+- **May 2026** Passed my Ph.D. qualifying exam! Many thanks to my committee.
+- **Mar 2026** Our [paper](https://www.jmlr.org/papers/v27/24-1538.html) on linear TD convergence theory with arbitrary features was accepted at **JMLR**.
+- **Jan 2026** Our [paper](https://openreview.net/forum?id=mBiPa311mz) on differential TD convergence theory was accepted at **AISTATS 2026**.
+- **Oct 2025** Open-sourced [PokeeResearch-7B](https://github.com/Pokee-AI/PokeeResearchOSS), a state-of-the-art 7B deep research agent ready to run on your local machine.
+- **Sep 2025** Our [paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/24e07a062e1043fbf360c6933ad201da-Abstract-Conference.html) on the provable emergence of in-context reinforcement learning was accepted at **NeurIPS 2025**.
+- **Jun 2025** Joined [Pokee AI](https://pokee.ai/) as a research scientist intern working on designing and training deep research agents.
+- **Jan 2025** Our [paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/2e3435554b430bd8fe92a60c509929a0-Abstract-Conference.html) on Transformers learning temporal difference methods in context was accepted at **ICLR 2025**.
+- **May 2024** Participated in the inaugural [AI-SCORE](https://ai-score.github.io/aiscore2024.html) summer school.
+- **Aug 2023** Joined the [University of Virginia](https://engineering.virginia.edu/departments/computer-science) as a Ph.D. student in Computer Science.
+- **Aug 2023** Attended [IEEE CoG 2023](https://2023.ieee-cog.org/) in Boston and presented *Deep Dive on Checkers Endgame Data*.
+- **Jun 2023** Defended my [master's thesis](https://era.library.ualberta.ca/items/66c60c35-8163-4ac5-a9a2-3412398dbe1d) at the University of Alberta. I am deeply grateful to [Martin](https://webdocs.cs.ualberta.ca/~mmueller/) and [Jonathan](https://webdocs.cs.ualberta.ca/~jonathan/) for their mentorship.
+- **May 2023** Our paper [*Deep Dive on Checkers Endgame Data*](https://ieeexplore.ieee.org/abstract/document/10333165) was accepted for oral presentation at [IEEE Conference on Games 2023](https://2023.ieee-cog.org/).
